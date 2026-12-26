@@ -6,6 +6,9 @@
 | `src/content.config.ts` | The `projects` content collection and its schema (`source`, `title`, `category`, `summary`, `order`, `period`, `impact`, `stack`, `metrics`); no company or client field |
 | `src/content/projects/` | One frontmatter-only file per delivered project, a declared copy from the portfolio; each names its source commit |
 | `scripts/sync-projects.mjs` | Copies the frontmatter of the portfolio projects whose `org` is listed in `PROJECT_ORGS` (a setting kept outside the repository), drops `org` and `client`, applies the edits file: `PROJECT_ORGS='<org>,<org>' node scripts/sync-projects.mjs <portfolio-checkout> [git-ref]` |
+| `scripts/copies.json` | The record of every declared copy from the portfolio: path, source commit, source path, kind (unchanged, adapted, synced), SHA-256 of the source at that commit and of the copy here |
+| `scripts/copies.mjs` | `npm run check:copies`: the copies are as recorded (offline); with a portfolio checkout, which copies are behind its `origin/main`; `--record` rewrites the hashes |
+| `Makefile` | One target per verb: `install`, `lint`, `typecheck`, `test`, `build`, `check-links`, `check-copies`, `check`, `dev`, `docs`, `docs-check` |
 | `scripts/project-edits.json` | Per project: whole fields replaced so they identify no client (each with the SHA-256 of the source text it replaces), and exact phrases for the company voice |
 | `src/pages/index.astro` | The home page: hero and the hub (no closing band: the hub's Contact cell is the way to start); then footer, sticky bar and Scout |
 | `src/pages/services/index.astro` | `/services/`, also the delivered work: "What we built, end to end" (`Services.astro`), closing call to action |
@@ -41,6 +44,7 @@
 | `src/styles/global.css` | Hive tokens (declared copy), reset, layout and type primitives, chips, buttons |
 | `tests/faq.test.ts` | Offline tests of Scout: stems, every suggestion answers itself, paraphrases, no placeholders, links only to the site's pages and contact routes, the greeting stays true |
 | `tests/dashboard.test.ts` | Offline tests of the reducers and the honeycomb layout; the fields account for every real project |
+| `tests/copies.test.ts` | Offline: every declared copy matches `scripts/copies.json`, names the recorded commit, and no unrecorded file names the portfolio as its source; the check is tried on a scratch copy |
 | `tests/no-confidential-names.test.ts` | Fails when a partner's or client's name appears in the repository's files; holds only SHA-256 hashes of the names |
 | `tests/no-personal-links.test.ts` | Fails on any link to the portfolio or the personal GitHub in `src/` or `public/` |
 | `public/` | `favicon.svg`, `images/stefan-seman.jpg`, `images/og.png` (share image) |

@@ -32,6 +32,13 @@ commit in each file, copies no write-up and no company or client name, applies `
 (identifying fields replaced, the company voice) and reports an edit that no longer fits or a first-person line
 left. It runs by hand, never in CI.
 
+**Copies in step.** Every declared copy from the portfolio (the twelve projects, the three hive components,
+`lib/honeycomb.ts`, `lib/dashboard.ts`, the `:root` tokens of `global.css` and the project schema) has an entry
+in `scripts/copies.json`: the commit it was copied at, the SHA-256 of the source at that commit and of the copy
+here. `tests/copies.test.ts` verifies the copies against it in CI with no clone of the portfolio;
+`scripts/copies.mjs` with a clone lists the copies behind the portfolio and rewrites the record
+([flow](../diagrams/flow-copies.md)).
+
 **Scout.** `ScoutChat.astro` renders the launcher and the panel. At build time it calls `buildFaq`
 (`src/data/faq.ts`) with the page paths and the project titles, fields and tools from the collection, and
 writes the resulting list into the page as JSON; the browser script reads that JSON and matches with

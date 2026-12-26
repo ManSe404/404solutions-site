@@ -11,8 +11,14 @@ The site is live at <https://manse404.github.io/404solutions-site/>. What is ope
 | 6 | Portrait at full resolution | open | `public/images/stefan-seman.jpg` | The current file is the 600 × 900 copy from the design canvas; a larger original would stay sharp on high-density screens. |
 | 7 | More Scout answers | open | `src/data/faq.ts`, `tests/faq.test.ts` | Questions visitors actually ask, once there are some to go by. Each new entry comes with its paraphrase test. |
 | 8 | Scout with a model | parked | — | Only if a fixed list stops being enough. It would need a written decision first: what visitor text goes to which provider, what it costs per month, and how prompt injection is kept away from anything the bot can do. |
+| 9 | Bring the copies up to the portfolio | open | the files in `scripts/copies.json` | On 2026-12-26 `node scripts/copies.mjs <portfolio-checkout>` reports 17 of the 19 copies behind the portfolio's `main`: the three hive components, `src/lib/dashboard.ts`, the project schema and all twelve projects (the colour tokens and `src/lib/honeycomb.ts` are current). Porting them changes what the site shows, so the owner reads each diff and decides ([development guide](guides/development.md#declared-copies-from-the-portfolio)). |
+| 10 | The rest of the documentation layout | open | `docs/` | `product/users-and-problems.md`, `product/glossary.md`, `architecture/components/`, `runtime.md`, `data.md`, `deployment.md`, `crosscutting.md`, `risks.md`, `reference/configuration.md`; the notebook facts (outcome, problems, components, flows) as YAML headers, which today exist only in `docs/README.md` and `architecture/personal-data.md`. |
 
 Done:
+
+- The declared copies from the portfolio are recorded in `scripts/copies.json` and checked offline by
+  `tests/copies.test.ts` (2026-12-26); a root `Makefile` with one target per verb; vision, diagrams, guides,
+  operations and personal data added; `docs/index.html` generated from `docs/` and checked in CI.
 
 - Published on GitHub Pages from GitHub Actions, under the ManSe404 account, apart from the founder's portfolio;
   ruleset on `main` (pull request, required `build`, no force push or deletion); link check in CI; Dependabot.
