@@ -1,0 +1,160 @@
+{
+  "_about": "Declared copies from the portfolio repository. Each entry names the copy, the commit it was copied at, the source file, and two SHA-256 hashes: of the source at that commit and of the copy here. tests/copies.test.ts checks the copies against it offline; scripts/copies.mjs compares it with a local clone and rewrites it. Never edit a hash by hand.",
+  "source": "ManSe404/webpage",
+  "copies": [
+    {
+      "path": "src/lib/honeycomb.ts",
+      "commit": "1adafb1",
+      "source_path": "website/src/lib/honeycomb.ts",
+      "kind": "unchanged",
+      "header_lines": 3,
+      "source_sha256": "928b4513549ff93392bac4071f7a559b5d7168098e6ea68e23469c0ab200cbcf",
+      "copy_sha256": "1f2b0452610e257165cff8db92899c437aa54090b6aa53e5551a60e60facbf79"
+    },
+    {
+      "path": "src/lib/dashboard.ts",
+      "commit": "36bb05b",
+      "source_path": "website/src/lib/dashboard.ts",
+      "kind": "adapted",
+      "source_sha256": "ca00ccf2fec32e2148a64ec354785aa558ff0b53803580fff73791619337de45",
+      "copy_sha256": "faf49f54e3c254bc845e97402abcd32811dd7f108ec332a9076c218637c4225c"
+    },
+    {
+      "path": "src/components/hive/HiveDashboard.astro",
+      "commit": "36bb05b",
+      "source_path": "website/src/components/hive/HiveDashboard.astro",
+      "kind": "adapted",
+      "source_sha256": "c3e1519a6acac1de7bc8a02844df275fa6cacda8a668b2c084abbe26906a2bdc",
+      "copy_sha256": "dae62b95fc744ad25b8f19b2b93055d32b7f91b4e6e67831e15a24f5c0327d2a"
+    },
+    {
+      "path": "src/components/hive/ProjectHive.astro",
+      "commit": "1adafb1",
+      "source_path": "website/src/components/hive/ProjectHive.astro",
+      "kind": "adapted",
+      "source_sha256": "c4db0f42bc1644cc951941a92ac592701e4ad4394ceb093845e4ab57491a88ef",
+      "copy_sha256": "ed2d72ab67dcea7cf623a258c8e152756d39f18cbc74d446421266b650c35b4e"
+    },
+    {
+      "path": "src/components/hive/ProjectDetails.astro",
+      "commit": "1adafb1",
+      "source_path": "website/src/components/hive/ProjectDetails.astro",
+      "kind": "adapted",
+      "source_sha256": "c9139018eb36955f59ea04f716d08267c2d8adca4df5588c54091df98b1ca37a",
+      "copy_sha256": "c355fcef161cad3b1fc463d04d5acd0e337bfceba4211526d4918ea03efb1e19"
+    },
+    {
+      "path": "src/styles/global.css",
+      "commit": "86f8276",
+      "source_path": "website/src/styles/global.css",
+      "kind": "adapted",
+      "block": ":root",
+      "source_sha256": "da45d5ccb6b87fbfdd052c324a9fec651fe9d267374ee7546f1a11423dfadc73",
+      "copy_sha256": "6ab760f6e8754170ac7cab8ed141811fff1844c3c9dd7a9673c443edb132be4f"
+    },
+    {
+      "path": "src/content.config.ts",
+      "commit": "0dea22c",
+      "source_path": "website/src/content.config.ts",
+      "kind": "adapted",
+      "source_sha256": "524ee2f8a353e0eb56aa973c51da59eb593923ef8007e8520f0e12f672018e5b",
+      "copy_sha256": "4ee2b9ac819dc22b2e01a7ac665bb35071e6de04f1054ac4818c9c511486ceac"
+    },
+    {
+      "path": "src/content/projects/agentic-insights-platform.md",
+      "commit": "0dea22c",
+      "source_path": "website/src/content/projects/agentic-insights-platform.md",
+      "kind": "synced",
+      "source_sha256": "2abc1179fadcdc6270690b9a4b588ae52831f03dbb2dfc79ebe257f8554051a7",
+      "copy_sha256": "149d4d40989500c4eb2c9fd4edfb090a07bdf10dbae87090731f3154457a3467"
+    },
+    {
+      "path": "src/content/projects/ai-document-summarizer.md",
+      "commit": "0dea22c",
+      "source_path": "website/src/content/projects/ai-document-summarizer.md",
+      "kind": "synced",
+      "source_sha256": "22f940082e33eecf6cbf3e9928038fee9d42d2a4a6fe9fd617a78ee28d5fa25c",
+      "copy_sha256": "ff7e000b5aa9aef9ae1b44062c755b231d4f387ddf68ec3e609e953dd59337db"
+    },
+    {
+      "path": "src/content/projects/crowd-analytics.md",
+      "commit": "0dea22c",
+      "source_path": "website/src/content/projects/crowd-analytics.md",
+      "kind": "synced",
+      "source_sha256": "c9d56ca94177a099d723c3db5d534e424747e4578f7d8c2d8653d2122aa1667c",
+      "copy_sha256": "aea6e4736dc93e0055c7bd7979e217b5d74fd4b248adb7b0e8acdd17ec12b573"
+    },
+    {
+      "path": "src/content/projects/data-analytics-reporting.md",
+      "commit": "0dea22c",
+      "source_path": "website/src/content/projects/data-analytics-reporting.md",
+      "kind": "synced",
+      "source_sha256": "af1a9a0c8060c296a7931d523a664f1f585d5088789866841302d433ab2d0b23",
+      "copy_sha256": "6a54dda144aedc474b6a90f2a49110b073d8847a34dec6d1c437692626e9ec56"
+    },
+    {
+      "path": "src/content/projects/data-chatbot.md",
+      "commit": "0dea22c",
+      "source_path": "website/src/content/projects/data-chatbot.md",
+      "kind": "synced",
+      "source_sha256": "556a6caa181f3633a443d0a7f8eea75af567e5abd0b4dc90a1250c8064e30614",
+      "copy_sha256": "8e8e0c5f8f794db87bc9f1e65afc3513a4aac51fe4e3c5fe563d571b0b2705b4"
+    },
+    {
+      "path": "src/content/projects/document-lineage-chatbot.md",
+      "commit": "0dea22c",
+      "source_path": "website/src/content/projects/document-lineage-chatbot.md",
+      "kind": "synced",
+      "source_sha256": "5276a5b3fbac05b0d1e12511884df8716ad80f89b7f853fdce73cf5f29c2312f",
+      "copy_sha256": "4653e4dd16c2909d32d43fcc384ec8ad8c3c4b4f5df1b7fbf2bb9d794fed3ef5"
+    },
+    {
+      "path": "src/content/projects/evaluation-framework.md",
+      "commit": "0dea22c",
+      "source_path": "website/src/content/projects/evaluation-framework.md",
+      "kind": "synced",
+      "source_sha256": "78c0982f7d4666998c475a12865f04527a24feecda1652bf1199eec173622c65",
+      "copy_sha256": "1c8913ff6c6d3a5f624154bdcd142f9094f4bb7aa10608e951cf8d7fd0aa0678"
+    },
+    {
+      "path": "src/content/projects/legacy-backend-rebuild.md",
+      "commit": "0dea22c",
+      "source_path": "website/src/content/projects/legacy-backend-rebuild.md",
+      "kind": "synced",
+      "source_sha256": "0ee47a237bcf1d58133ebde3d898fcb77d73f8731eb009fd02bd467aa04232e5",
+      "copy_sha256": "31220d3c8d2a2150ecb3aa73c6d7794cbbe6de685aad10dd9828abe8a88f2a63"
+    },
+    {
+      "path": "src/content/projects/marketing-content-manager.md",
+      "commit": "0dea22c",
+      "source_path": "website/src/content/projects/marketing-content-manager.md",
+      "kind": "synced",
+      "source_sha256": "b7a76bcea2bc48b5322a47d234554432a39f520c9d804bfa06ab3d339b28ece9",
+      "copy_sha256": "2bf0b3a7f5d69264a275fd76d46f7851ded9e9720909f2413ca554e7b51c3dbf"
+    },
+    {
+      "path": "src/content/projects/multilingual-qa-chatbot.md",
+      "commit": "0dea22c",
+      "source_path": "website/src/content/projects/multilingual-qa-chatbot.md",
+      "kind": "synced",
+      "source_sha256": "9d34cd9181c07e4dc6461fcb3b33abed39273bd3995beca9bf182474e66a9c53",
+      "copy_sha256": "4116d00fe8c5c2a2a1bbf111d0bffc6c28a71c2693958439ed04427e7b67add5"
+    },
+    {
+      "path": "src/content/projects/riskfocus.md",
+      "commit": "0dea22c",
+      "source_path": "website/src/content/projects/riskfocus.md",
+      "kind": "synced",
+      "source_sha256": "7899f462b35af2149a89453f2720f1c5cbd7eea3ef3e0374e7e22e65031cd3fa",
+      "copy_sha256": "c814387b3d3bdd8c15b941b7113ef7cf58a4db1db7621b6644033c0f6ddbb3bf"
+    },
+    {
+      "path": "src/content/projects/supply-chain-forecasting.md",
+      "commit": "0dea22c",
+      "source_path": "website/src/content/projects/supply-chain-forecasting.md",
+      "kind": "synced",
+      "source_sha256": "8dc4d6b1ddd04c9f41c4c0a46010db5d8cc3faaa77e2da04b10865e9dfe24a13",
+      "copy_sha256": "d49baff26c1fa994844d98f4f6fa37fa0454927a600d91626e224642bcc2cd00"
+    }
+  ]
+}

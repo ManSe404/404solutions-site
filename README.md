@@ -29,11 +29,14 @@ Needs Node.js 24 (CI uses 24; Astro 7 needs 22.23.4 or newer, and the tests rely
 npm install
 npm run dev       # http://localhost:4321/404solutions-site/, reloads on save
 npm run check     # astro check: types and templates
-npm test          # offline tests: Scout, reducers, layout, no personal links, no partner or client names
+npm test          # offline tests: Scout, reducers, layout, declared copies, no personal links, no partner or client names
 npm run build     # static site in dist/
 npm run check:links  # every internal link and #anchor in dist/ resolves (after build)
 npm run preview   # serves dist/ the way a host would
+npm run check:copies  # the declared copies from the portfolio are as recorded in scripts/copies.json
 ```
+
+`make check` runs the checks in one go; `make help` lists every target.
 
 `check`, `test`, `build` and `check:links` are the checks of this repository. The workflow
 `.github/workflows/site.yml` runs them on every pull request (job `build`, a required check) and, on a merge to
@@ -61,6 +64,12 @@ removed, and a report: a replaced field that changed in the source, a phrase no 
 line left. Fix those in the edits
 file, run it again and review the diff. Each file's `source:` line names the portfolio commit it matches. Never
 edit a copied file by hand: the next sync overwrites it. Content changes go to the portfolio.
+
+After a sync, run `node scripts/copies.mjs --record <portfolio-checkout>`: `scripts/copies.json` records, for
+every declared copy (the projects, the hive components, the layout helper, the colour tokens, the project
+schema), the commit it was copied at and the hashes of the source and of the copy, and `npm test` fails when a
+copy and its record part ways. `node scripts/copies.mjs <portfolio-checkout>` lists the copies that are behind
+the portfolio ([development guide](docs/guides/development.md#declared-copies-from-the-portfolio)).
 
 ## Where to change what
 
