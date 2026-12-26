@@ -95,6 +95,7 @@ for (const name of readdirSync(target)) {
 
 console.log(`synced ${copies.size} projects from ManSe404/webpage@${commit}: ${[...copies.keys()].join(', ')}`);
 if (removed.length) console.log(`removed: ${removed.join(', ')}`);
+console.log('next: node scripts/copies.mjs --record <portfolio-checkout>, so scripts/copies.json records the new copies');
 
 // The company site speaks as "we": first-person lines left after the edits are
 // listed, so a new one gets its entry in project-edits.json.

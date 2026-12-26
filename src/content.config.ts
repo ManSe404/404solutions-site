@@ -4,7 +4,9 @@ import { z } from 'astro/zod';
 
 // The projects 404 Solutions delivered: a declared copy of the portfolio's
 // project frontmatter, made by scripts/sync-projects.mjs, with no
-// company or client named. Never edited by hand; content changes go
+// company or client named. The schema is the portfolio's `projects` schema
+// (ManSe404/webpage@0dea22c website/src/content.config.ts) without `org`,
+// `client`, `featured` and `link`, and with `source`. Never edited by hand; content changes go
 // to the portfolio and are synced back, site-only wording goes to
 // scripts/project-edits.json.
 const projects = defineCollection({
