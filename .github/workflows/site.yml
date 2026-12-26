@@ -1,7 +1,7 @@
 # Checks the site on every pull request and publishes it to GitHub Pages from main.
 #
-# Pull request: type-check, the offline tests (Scout, the reducers, no personal
-# links, no partner or client names), a full build and a check of every
+# Pull request: type-check, the offline tests (Scout, the reducers, the declared
+# copies from the portfolio, no personal links, no partner or client names), a full build and a check of every
 # internal link in it. `build` is the required check on main, so nothing merges unbuilt.
 # Push to main: the same, then the build is deployed to Pages.
 name: Site (check, test, build, deploy)
@@ -49,6 +49,10 @@ jobs:
 
       - name: Check internal links
         run: npm run check:links
+
+      # docs/index.html is generated from docs/; this fails when it is stale.
+      - name: Check the docs overview
+        run: make docs-check
 
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
